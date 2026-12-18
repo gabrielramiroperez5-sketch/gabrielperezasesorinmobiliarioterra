@@ -1,12 +1,802 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>estudioinmobiliarioterra</title>
+    <title>Gabriel Pérez — Asesor Inmobiliario | Terra Estudio Inmobiliario</title>
+    <meta name="description" content="Compra, venta, alquiler y anticrético de inmuebles en Cochabamba con Gabriel Pérez, Asesor Inmobiliario.">
+
+    <!-- Tailwind CSS vía CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="style.css">
+
+    <!-- Fuentes elegantes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        terra: {
+                            green: '#0A3317',
+                            greenLight: '#14532D',
+                            greenSoft: '#EBF2ED',
+                            silver: '#CBD5E1',
+                            silverDark: '#64748B',
+                            white: '#FFFFFF',
+                            bg: '#F8FAFC',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- =========================================================
+         BLOQUE RESERVADO PARA EL CÓDIGO BASE DEL META PIXEL
+         ========================================================= -->
+    <!-- Meta Pixel Code -->
+    <!--
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'TU_PIXEL_ID_AQUI');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=TU_PIXEL_ID_AQUI&ev=PageView&noscript=1"
+    /></noscript>
+    -->
+    <!-- End Meta Pixel Code -->
 </head>
-<body>
-    
+<body class="bg-terra-bg text-slate-900 font-sans antialiased">
+
+    <!-- NAVBAR -->
+    <header class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+            <a href="#inicio" class="flex items-center gap-3">
+                <div class="relative">
+                    <img src="logo-terra.jpeg" alt="Terra Estudio Inmobiliario" class="editable-logo h-10 w-10 sm:h-12 sm:w-12 rounded-xl object-cover border border-slate-300 shadow-sm">
+                    <button type="button" data-logo-edit="nav" class="admin-only-inline hidden items-center justify-center absolute -bottom-1 -right-1 px-1.5 py-0.5 rounded bg-terra-green text-white text-[9px] font-bold shadow hover:bg-terra-greenLight">Logo</button>
+                </div>
+                <div class="flex flex-col leading-tight">
+                    <span class="font-serif text-base sm:text-lg font-bold tracking-wide text-terra-green">
+                        Gabriel Pérez — Asesor Inmobiliario
+                    </span>
+                    <span class="text-[9px] sm:text-[10px] uppercase tracking-[0.2em] text-terra-silverDark font-semibold">
+                        Terra Estudio Inmobiliario
+                    </span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-7 text-xs font-semibold uppercase tracking-[0.15em] text-slate-600">
+                <a href="#propiedades" class="hover:text-terra-green transition">Propiedades</a>
+                <a href="#servicios" class="hover:text-terra-green transition">Servicios</a>
+                <a href="#frases" class="hover:text-terra-green transition">Filosofía</a>
+            </nav>
+
+            <a href="https://wa.me/59179394959?text=Hola%20Gabriel%2C%20quisiera%20agendar%20una%20cita%20con%20Gabriel%20P%C3%A9rez%20Asesor%20Inmobiliario."
+               target="_blank"
+               rel="noopener noreferrer"
+               onclick="if(typeof fbq==='function'){fbq('track', 'Lead');}"
+               class="inline-flex items-center gap-2 bg-terra-green hover:bg-terra-greenLight text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2.5 rounded-full transition shadow-md">
+                <span>Agendar Cita</span>
+                <svg class="w-4 h-4 text-terra-silver" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- 1. SECCIÓN HERO CON TU LOGO -->
+    <section id="inicio" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 bg-terra-green text-white overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(203,213,225,0.16),transparent_45%)]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(20,83,45,0.85),transparent_55%)]"></div>
+
+        <div class="relative max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <!-- Texto Hero -->
+            <div class="lg:col-span-7 text-center lg:text-left">
+                <span class="editable-text inline-block mb-3 px-4 py-1.5 rounded-full border border-slate-300/40 bg-white/10 text-slate-200 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.22em]" data-key="hero_badge">
+                    Cochabamba, Bolivia &bull; Asesoría Directa
+                </span>
+
+                <p class="text-xs uppercase tracking-[0.22em] text-terra-silver font-semibold mb-2">
+                    Terra Estudio Inmobiliario
+                </p>
+
+                <h1 class="editable-text font-serif text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.08] tracking-tight text-white" data-key="hero_title">
+                    Gabriel Pérez <span class="text-terra-silver italic">Asesor Inmobiliario</span>
+                </h1>
+
+                <p class="editable-text mt-5 text-base sm:text-lg text-slate-200 font-medium max-w-2xl mx-auto lg:mx-0 leading-relaxed" data-key="hero_slogan">
+                    “Tu patrimonio merece respaldo, estrategia y cierre seguro en venta, alquiler o anticrético.”
+                </p>
+
+                <p class="editable-text mt-3 text-sm sm:text-base text-slate-300/90 max-w-xl mx-auto lg:mx-0 font-light" data-key="hero_desc">
+                    Acompañamiento personalizado en Cochabamba para propietarios que desean vender o rentar sin riesgos y familias que buscan su próximo hogar.
+                </p>
+
+                <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                    <a href="https://wa.me/59179394959?text=Hola%20Gabriel%2C%20deseo%20agendar%20una%20cita%20por%20WhatsApp%20para%20asesoramiento%20inmobiliario."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       onclick="if(typeof fbq==='function'){fbq('track', 'Lead');}"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-white hover:bg-slate-100 text-terra-green font-bold text-sm sm:text-base px-8 py-4 rounded-full shadow-xl transition transform hover:-translate-y-0.5">
+                        Agendar Cita por WhatsApp
+                    </a>
+                    <a href="#propiedades" class="text-sm font-medium text-terra-silver hover:text-white underline underline-offset-4 transition">
+                        Explorar catálogo
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta Protagonista con tu Logo -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="silver-frame max-w-xs w-full relative">
+                    <div class="rounded-2xl overflow-hidden bg-terra-green border border-white/20 relative">
+                        <img src="logo-terra.jpeg" alt="Logo Terra Estudio Inmobiliario" class="editable-logo w-full h-auto object-cover">
+                        <button type="button" data-logo-edit="hero" class="admin-only-inline hidden items-center gap-1.5 absolute bottom-3 right-3 px-3 py-1.5 rounded-full bg-white/95 text-terra-green text-[11px] font-bold shadow-lg hover:bg-slate-100">
+                            &#9998; Cambiar logo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. CATÁLOGO DE INMUEBLES SEPARADO POR CATEGORÍA -->
+    <section id="propiedades" class="py-16 sm:py-24 px-4 sm:px-6 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <p class="text-xs font-bold uppercase tracking-[0.25em] text-terra-greenLight mb-2">Portafolio Exclusivo</p>
+            <h2 class="editable-text font-serif text-3xl sm:text-5xl font-bold text-terra-green" data-key="catalogo_title">
+                Inmuebles en Cochabamba
+            </h2>
+            <p class="editable-text mt-3 text-sm sm:text-base text-slate-600" data-key="catalogo_sub">
+                Filtra por categoría y haz clic en cualquier tarjeta para girar y ver su descripción completa.
+            </p>
+        </div>
+
+        <!-- Filtros de Categoría + Botón Agregar Nuevo Producto (visible al activar edición) -->
+        <div class="flex flex-wrap items-center justify-center gap-3 mb-12">
+            <button type="button" class="filter-btn active px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider border border-terra-green bg-terra-green text-white transition" data-filter="todos">
+                Todos
+            </button>
+            <button type="button" class="filter-btn px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider border border-slate-300 bg-white text-slate-700 hover:border-terra-green transition" data-filter="venta">
+                Ventas
+            </button>
+            <button type="button" class="filter-btn px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider border border-slate-300 bg-white text-slate-700 hover:border-terra-green transition" data-filter="alquiler">
+                Alquileres
+            </button>
+            <button type="button" class="filter-btn px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider border border-slate-300 bg-white text-slate-700 hover:border-terra-green transition" data-filter="anticretico">
+                Anticréticos
+            </button>
+
+            <button type="button" id="btn-add-property" class="admin-only-inline hidden items-center gap-2 px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider bg-terra-greenLight hover:bg-terra-green text-white shadow-md transition">
+                + Añadir nuevo producto
+            </button>
+        </div>
+
+        <!-- Grilla dinámica de inmuebles con giro 3D -->
+        <div id="properties-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+    </section>
+
+    <!-- 3. SERVICIOS -->
+    <section id="servicios" class="py-16 sm:py-20 bg-white border-y border-slate-200 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <p class="text-xs font-bold uppercase tracking-[0.25em] text-terra-greenLight mb-2">Soluciones Integrales</p>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-terra-green">
+                    ¿Cómo te ayudamos?
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="silver-gradient p-7 rounded-2xl silver-border">
+                    <div class="w-11 h-11 rounded-xl bg-terra-green text-white flex items-center justify-center mb-4 font-serif text-xl font-bold">01</div>
+                    <h3 class="font-serif text-2xl font-bold text-terra-green mb-2">Ventas</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Valuación real, promoción estratégica y negociación directa para vender tu propiedad con respaldo total.</p>
+                </div>
+                <div class="silver-gradient p-7 rounded-2xl silver-border">
+                    <div class="w-11 h-11 rounded-xl bg-terra-green text-white flex items-center justify-center mb-4 font-serif text-xl font-bold">02</div>
+                    <h3 class="font-serif text-2xl font-bold text-terra-green mb-2">Alquileres</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Filtramos inquilinos confiables para propietarios y acompañamos a familias a elegir espacios cómodos y bien ubicados.</p>
+                </div>
+                <div class="silver-gradient p-7 rounded-2xl silver-border">
+                    <div class="w-11 h-11 rounded-xl bg-terra-green text-white flex items-center justify-center mb-4 font-serif text-xl font-bold">03</div>
+                    <h3 class="font-serif text-2xl font-bold text-terra-green mb-2">Anticréticos</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Operaciones con revisión documental clara y contratos respaldados para tranquilidad de propietarios e inversionistas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FRASES MOTIVADORAS Y ESLOGAN -->
+    <section id="frases" class="py-16 sm:py-24 px-4 sm:px-6 max-w-5xl mx-auto text-center">
+        <div class="bg-terra-green text-white rounded-3xl p-8 sm:p-14 shadow-xl border border-slate-300/30 relative overflow-hidden">
+            <p class="text-xs uppercase tracking-[0.25em] text-terra-silver font-semibold mb-4">Nuestra Visión</p>
+            <blockquote class="editable-text font-serif text-2xl sm:text-4xl italic font-medium leading-snug text-white" data-key="quote_main">
+                “No solo entregamos llaves; abrimos la puerta a tus próximos grandes recuerdos y al crecimiento de tu patrimonio.”
+            </blockquote>
+            <div class="w-16 h-0.5 bg-terra-silver mx-auto my-6"></div>
+            <p class="editable-text text-sm sm:text-base text-slate-300 max-w-xl mx-auto" data-key="quote_sub">
+                Invertir con claridad hoy es construir la tranquilidad de tu familia mañana.
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white text-slate-600 py-10 px-4 sm:px-6 text-center border-t border-slate-200 relative">
+        <div class="relative inline-block mb-3">
+            <img src="logo-terra.jpeg" alt="Terra Estudio Inmobiliario" class="editable-logo h-14 w-14 mx-auto rounded-2xl object-cover border border-slate-300 shadow-sm">
+            <button type="button" data-logo-edit="footer" class="admin-only-inline hidden items-center justify-center absolute -bottom-1 -right-2 px-1.5 py-0.5 rounded bg-terra-green text-white text-[9px] font-bold shadow hover:bg-terra-greenLight">Logo</button>
+        </div>
+        <p class="font-serif text-2xl font-bold text-terra-green tracking-wider">Gabriel Pérez — Asesor Inmobiliario</p>
+        <p class="text-xs uppercase tracking-[0.2em] text-terra-silverDark font-semibold mt-1">Terra Estudio Inmobiliario</p>
+        <p class="text-xs text-slate-500 mt-2">Cochabamba, Bolivia &bull; WhatsApp: +591 79394959</p>
+        <p class="text-[11px] text-slate-400 mt-4">&copy; 2026 Todos los derechos reservados.</p>
+
+        <!-- Botón de edición discreto / escondido -->
+        <button type="button"
+                id="toggle-admin"
+                aria-label="Acceso de edición"
+                title="Acceso de edición"
+                class="fixed bottom-3 left-3 z-40 w-7 h-7 rounded-full flex items-center justify-center text-[11px] text-slate-400/35 hover:text-white hover:bg-terra-green bg-transparent border border-transparent hover:border-slate-300 transition opacity-30 hover:opacity-100">
+            &#9998;
+        </button>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <a href="https://wa.me/59179394959?text=Hola%20Gabriel%2C%20quisiera%20agendar%20una%20cita%20con%20Gabriel%20P%C3%A9rez%20Asesor%20Inmobiliario."
+       target="_blank"
+       rel="noopener noreferrer"
+       onclick="if(typeof fbq==='function'){fbq('track', 'Lead');}"
+       aria-label="Agendar Cita por WhatsApp"
+       class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-sm px-4 py-3.5 rounded-full shadow-xl transition transform hover:-translate-y-1">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 32 32">
+            <path d="M16 2a13 13 0 0 0-11 20l-2 7 7-2a13 13 0 1 0 6-25zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4A10.6 10.6 0 1 1 16 25.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.6 8.6 0 0 1-2.5-1.6 9.5 9.5 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.5c.2-.2.2-.3.3-.5s0-.4 0-.5-.7-1.7-1-2.3-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1.1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c.7.3 1.3.5 1.7.6a4.1 4.1 0 0 0 1.9.1 3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.4z"/>
+        </svg>
+        <span class="hidden sm:inline">Agendar Cita</span>
+    </a>
+
+    <!-- MODAL PARA EDITAR LOGOS -->
+    <div id="logo-modal" class="fixed inset-0 z-[110] hidden items-center justify-center bg-slate-900/70 backdrop-blur-sm p-4">
+        <div class="bg-white w-full max-w-md rounded-2xl p-6 shadow-2xl border border-slate-200">
+            <div class="flex items-start justify-between mb-4">
+                <div>
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-terra-greenLight font-bold">Identidad Visual</p>
+                    <h3 class="font-serif text-2xl font-bold text-terra-green">Cambiar Logo</h3>
+                </div>
+                <button type="button" id="close-logo-modal" class="text-2xl text-slate-400 hover:text-slate-800 leading-none">&times;</button>
+            </div>
+
+            <form id="logo-form" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Subir nuevo logo desde tu dispositivo</label>
+                    <input type="file" id="logo-file" accept="image/*" class="w-full text-xs text-slate-600">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">O pegar URL / nombre de archivo</label>
+                    <input type="text" id="logo-url" placeholder="logo-terra.jpeg o https://..." class="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm focus:border-terra-green focus:outline-none">
+                </div>
+                <label class="flex items-center gap-2 text-xs text-slate-600 cursor-pointer">
+                    <input type="checkbox" id="logo-apply-all" checked class="rounded border-slate-300 text-terra-green">
+                    Aplicar en toda la página (Navbar, Hero y Footer)
+                </label>
+
+                <div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-200">
+                    <button type="button" id="reset-logo" class="px-4 py-2 rounded-full text-xs font-semibold border border-slate-300 text-slate-600 hover:bg-slate-100">
+                        Restaurar
+                    </button>
+                    <div class="flex gap-2">
+                        <button type="button" id="cancel-logo-modal" class="px-4 py-2 rounded-full text-xs font-semibold border border-slate-300 text-slate-600 hover:bg-slate-100">
+                            Cancelar
+                        </button>
+                        <button type="submit" class="px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-terra-green hover:bg-terra-greenLight text-white">
+                            Guardar logo
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL PARA AÑADIR / EDITAR INMUEBLE -->
+    <div id="property-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-900/70 backdrop-blur-sm p-4">
+        <div class="bg-white w-full max-w-lg rounded-2xl p-6 sm:p-7 shadow-2xl border border-slate-200 max-h-[92vh] overflow-y-auto">
+            <div class="flex items-start justify-between mb-4">
+                <div>
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-terra-greenLight font-bold">Panel Privado</p>
+                    <h3 id="modal-heading" class="font-serif text-2xl font-bold text-terra-green">Añadir Nuevo Producto</h3>
+                </div>
+                <button type="button" id="close-modal" class="text-2xl text-slate-400 hover:text-slate-800 leading-none">&times;</button>
+            </div>
+
+            <form id="property-form" class="space-y-4">
+                <input type="hidden" id="prop-id">
+
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Categoría</label>
+                    <select id="prop-category" class="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm focus:border-terra-green focus:outline-none" required>
+                        <option value="venta">Venta</option>
+                        <option value="alquiler">Alquiler</option>
+                        <option value="anticretico">Anticrético</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Título del inmueble / producto</label>
+                    <input type="text" id="prop-title" placeholder="Ej: Casa Multifamiliar Barrio Los Olivos" class="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm focus:border-terra-green focus:outline-none" required>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Precio</label>
+                        <input type="text" id="prop-price" placeholder="Ej: $us 120,000" class="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm focus:border-terra-green focus:outline-none" required>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Zona / Ubicación</label>
+                        <input type="text" id="prop-location" placeholder="Ej: Quillacollo / Cala Cala" class="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm focus:border-terra-green focus:outline-none" required>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Detalles / Características (parte trasera)</label>
+                    <textarea id="prop-details" rows="3" placeholder="Ej: 287 m², 2 departamentos, garaje para 3 autos, terraza..." class="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm focus:border-terra-green focus:outline-none" required></textarea>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Subir foto desde tu dispositivo</label>
+                    <input type="file" id="prop-file" accept="image/*" class="w-full text-xs text-slate-600">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">O pegar URL de imagen</label>
+                    <input type="text" id="prop-image-url" placeholder="https://... o nombre-foto.jpg" class="w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm focus:border-terra-green focus:outline-none">
+                </div>
+
+                <div class="flex items-center justify-end gap-3 pt-3 border-t border-slate-200">
+                    <button type="button" id="cancel-modal" class="px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider border border-slate-300 text-slate-600 hover:bg-slate-100">
+                        Cancelar
+                    </button>
+                    <button type="submit" class="px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-terra-green hover:bg-terra-greenLight text-white shadow-md">
+                        Guardar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const ADMIN_PIN = 'TERRA2026';
+            const SESSION_KEY = 'terra_admin_session_v1';
+            const TEXTS_KEY = 'terra_texts_v1';
+            const PROPS_KEY = 'terra_properties_v1';
+            const LOGOS_KEY = 'terra_logos_v1';
+            const DEFAULT_LOGO = 'logo-terra.jpeg';
+            const WA_NUMBER = '59179394959';
+
+            const defaultProperties = [
+                {
+                    id: 'p1',
+                    category: 'venta',
+                    title: 'Casa Multifamiliar Barrio Los Olivos',
+                    price: '$us 120,000 (Negociable)',
+                    location: 'Quillacollo, Cochabamba',
+                    details: '287 m² de terreno, 170 m² construidos, 2 departamentos, garaje para 3 vehículos, sauna y terraza.',
+                    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80'
+                },
+                {
+                    id: 'p2',
+                    category: 'venta',
+                    title: 'Lote en Esquina — Km 7 Av. Blanco Galindo',
+                    price: '$us 158,000',
+                    location: 'Colcapirhua, Cochabamba',
+                    details: '411 m² en esquina sobre calle asfaltada de 12.5 m, todos los servicios básicos y transporte público.',
+                    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80'
+                },
+                {
+                    id: 'p3',
+                    category: 'alquiler',
+                    title: 'Departamento Minimalista en Cala Cala',
+                    price: 'Bs. 3,200 / mes',
+                    location: 'Zona Norte, Cochabamba',
+                    details: '2 dormitorios, cocina equipada, balcón panorámico y parqueo privado en edificio seguro.',
+                    image: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80'
+                },
+                {
+                    id: 'p4',
+                    category: 'anticretico',
+                    title: 'Departamento Familiar en Anticrético',
+                    price: '$us 32,000',
+                    location: 'Av. América, Cochabamba',
+                    details: '3 dormitorios, living comedor amplio, 2 baños, documentación al día y entrega inmediata.',
+                    image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80'
+                }
+            ];
+
+            const labels = {
+                venta: 'Venta',
+                alquiler: 'Alquiler',
+                anticretico: 'Anticrético'
+            };
+
+            let currentFilter = 'todos';
+            let pendingImage = null;
+            let pendingLogo = null;
+            let activeLogoSlot = 'hero';
+
+            const grid = document.getElementById('properties-grid');
+            const toggleAdminBtn = document.getElementById('toggle-admin');
+            const addPropBtn = document.getElementById('btn-add-property');
+            const modal = document.getElementById('property-modal');
+            const form = document.getElementById('property-form');
+            const modalHeading = document.getElementById('modal-heading');
+
+            const logoModal = document.getElementById('logo-modal');
+            const logoForm = document.getElementById('logo-form');
+            const logoFileInput = document.getElementById('logo-file');
+            const logoUrlInput = document.getElementById('logo-url');
+            const logoApplyAllInput = document.getElementById('logo-apply-all');
+
+            function isAuth() {
+                return sessionStorage.getItem(SESSION_KEY) === 'ok';
+            }
+
+            function requireAuth() {
+                if (isAuth()) return true;
+                const pass = prompt('Acceso exclusivo — Gabriel Pérez Asesor Inmobiliario\nIngresa el código de edición:');
+                if (pass === null) return false;
+                if (pass === ADMIN_PIN) {
+                    sessionStorage.setItem(SESSION_KEY, 'ok');
+                    return true;
+                }
+                alert('Código incorrecto.');
+                return false;
+            }
+
+            function getLogos() {
+                try {
+                    return JSON.parse(localStorage.getItem(LOGOS_KEY) || '{}');
+                } catch (e) {
+                    return {};
+                }
+            }
+
+            function saveLogos(data) {
+                localStorage.setItem(LOGOS_KEY, JSON.stringify(data));
+            }
+
+            function applyLogos() {
+                const saved = getLogos();
+                const slots = {
+                    nav: document.querySelector('[data-logo-edit="nav"]')?.previousElementSibling,
+                    hero: document.querySelector('[data-logo-edit="hero"]')?.previousElementSibling,
+                    footer: document.querySelector('[data-logo-edit="footer"]')?.previousElementSibling
+                };
+                Object.keys(slots).forEach((key) => {
+                    if (slots[key]) {
+                        slots[key].src = saved[key] || saved.all || DEFAULT_LOGO;
+                    }
+                });
+            }
+
+            function getProperties() {
+                try {
+                    const raw = localStorage.getItem(PROPS_KEY);
+                    return raw ? JSON.parse(raw) : [...defaultProperties];
+                } catch (e) {
+                    return [...defaultProperties];
+                }
+            }
+
+            function saveProperties(list) {
+                localStorage.setItem(PROPS_KEY, JSON.stringify(list));
+            }
+
+            function loadTexts() {
+                try {
+                    const saved = JSON.parse(localStorage.getItem(TEXTS_KEY) || '{}');
+                    document.querySelectorAll('.editable-text').forEach((el) => {
+                        const key = el.dataset.key;
+                        if (saved[key]) el.innerHTML = saved[key];
+                    });
+                } catch (e) {}
+            }
+
+            function saveTexts() {
+                const data = {};
+                document.querySelectorAll('.editable-text').forEach((el) => {
+                    data[el.dataset.key] = el.innerHTML;
+                });
+                localStorage.setItem(TEXTS_KEY, JSON.stringify(data));
+            }
+
+            function escapeAttr(str) {
+                return String(str || '').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+            }
+
+            function renderProperties() {
+                const list = getProperties();
+                const filtered = currentFilter === 'todos'
+                    ? list
+                    : list.filter(p => p.category === currentFilter);
+
+                if (filtered.length === 0) {
+                    grid.innerHTML = `<div class="col-span-full text-center py-12 bg-white rounded-2xl border border-slate-200 text-slate-500 text-sm">Aún no hay inmuebles registrados en esta categoría.</div>`;
+                    return;
+                }
+
+                const fallbackLogo = getLogos().hero || getLogos().all || DEFAULT_LOGO;
+
+                grid.innerHTML = filtered.map((p) => {
+                    const imgSrc = p.image || fallbackLogo;
+                    const waText = encodeURIComponent(`Hola Gabriel, me interesa: ${p.title} (${labels[p.category]}) - ${p.price}`);
+                    return `
+                        <article class="terra-flip-card" data-prop-id="${escapeAttr(p.id)}">
+                            <div class="terra-flip-inner">
+                                <!-- Cara Frontal -->
+                                <div class="terra-flip-front terra-card rounded-2xl overflow-hidden flex flex-col">
+                                    <div class="relative h-56 bg-slate-100 overflow-hidden">
+                                        <img src="${escapeAttr(imgSrc)}" alt="${escapeAttr(p.title)}" class="w-full h-full object-cover transition duration-500">
+                                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest bg-terra-green text-white shadow">
+                                            ${labels[p.category] || p.category}
+                                        </span>
+                                        <div class="admin-only hidden absolute top-3 right-3 gap-1.5" data-stop-flip="true">
+                                            <button type="button" onclick="window.terraEditProp('${escapeAttr(p.id)}')" class="px-2.5 py-1 rounded-lg bg-white/95 text-terra-green text-[11px] font-bold shadow hover:bg-slate-100">Editar</button>
+                                            <button type="button" onclick="window.terraDeleteProp('${escapeAttr(p.id)}')" class="px-2.5 py-1 rounded-lg bg-red-600 text-white text-[11px] font-bold shadow hover:bg-red-700">Borrar</button>
+                                        </div>
+                                    </div>
+                                    <div class="p-6 flex-1 flex flex-col">
+                                        <p class="text-[11px] uppercase tracking-wider text-terra-silverDark font-semibold mb-1">${p.location}</p>
+                                        <h3 class="font-serif text-2xl font-bold text-terra-green leading-snug mb-2">${p.title}</h3>
+                                        <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1 line-clamp-2">${p.details}</p>
+                                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                                            <span class="font-bold text-base text-terra-green">${p.price}</span>
+                                            <span class="text-[11px] font-semibold uppercase tracking-wider text-terra-greenLight">Ver detalle ↻</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Cara Trasera (Giro 180° con misma foto oscurecida) -->
+                                <div class="terra-flip-back rounded-2xl overflow-hidden relative flex flex-col justify-between p-6 text-white" style="background-image: url('${escapeAttr(imgSrc)}');">
+                                    <div class="terra-flip-back-overlay"></div>
+                                    <div class="relative z-10">
+                                        <div class="flex items-center justify-between gap-2 mb-3">
+                                            <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest bg-white/15 border border-slate-300/40 text-terra-silver">
+                                                ${labels[p.category] || p.category}
+                                            </span>
+                                            <button type="button" class="btn-flip-back text-xs font-semibold text-terra-silver hover:text-white underline underline-offset-4">
+                                                Volver ↺
+                                            </button>
+                                        </div>
+                                        <p class="text-[11px] uppercase tracking-wider text-terra-silver font-semibold">${p.location}</p>
+                                        <h3 class="font-serif text-2xl font-bold leading-snug mt-1 mb-3">${p.title}</h3>
+                                        <p class="text-sm text-slate-100 leading-relaxed">${p.details}</p>
+                                    </div>
+                                    <div class="relative z-10 pt-4 border-t border-white/20 flex items-center justify-between gap-3" data-stop-flip="true">
+                                        <span class="font-bold text-base text-terra-silver">${p.price}</span>
+                                        <a href="https://wa.me/${WA_NUMBER}?text=${waText}"
+                                           target="_blank"
+                                           rel="noopener noreferrer"
+                                           onclick="if(typeof fbq==='function'){fbq('track', 'Lead');}"
+                                           class="inline-flex items-center px-4 py-2 rounded-full bg-white hover:bg-slate-100 text-terra-green text-xs font-bold transition shadow">
+                                            Consultar
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    `;
+                }).join('');
+
+                grid.querySelectorAll('.terra-flip-card').forEach((card) => {
+                    card.addEventListener('click', (e) => {
+                        if (e.target.closest('[data-stop-flip="true"]') || e.target.closest('a')) return;
+                        if (e.target.closest('.btn-flip-back')) {
+                            card.classList.remove('is-flipped');
+                            return;
+                        }
+                        card.classList.toggle('is-flipped');
+                    });
+                });
+            }
+
+            document.querySelectorAll('.filter-btn').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    currentFilter = btn.dataset.filter;
+                    document.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    renderProperties();
+                });
+            });
+
+            toggleAdminBtn.addEventListener('click', () => {
+                const entering = !document.body.classList.contains('edit-mode');
+                if (entering && !requireAuth()) return;
+
+                document.body.classList.toggle('edit-mode');
+                const active = document.body.classList.contains('edit-mode');
+
+                document.querySelectorAll('.editable-text').forEach((el) => {
+                    el.contentEditable = active ? 'true' : 'false';
+                });
+
+                if (!active) {
+                    saveTexts();
+                    toggleAdminBtn.innerHTML = '&#9998;';
+                    toggleAdminBtn.classList.remove('w-auto', 'px-4', 'bg-terra-green', 'text-white', 'opacity-100');
+                    toggleAdminBtn.classList.add('w-7', 'opacity-30');
+                } else {
+                    toggleAdminBtn.innerHTML = '&#10003; Salir';
+                    toggleAdminBtn.classList.remove('w-7', 'opacity-30');
+                    toggleAdminBtn.classList.add('w-auto', 'px-4', 'bg-terra-green', 'text-white', 'opacity-100');
+                }
+            });
+
+            // Modal de Logos
+            document.querySelectorAll('[data-logo-edit]').forEach((btn) => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    if (!requireAuth()) return;
+                    activeLogoSlot = btn.dataset.logoEdit;
+                    pendingLogo = null;
+                    logoFileInput.value = '';
+                    const currentImg = btn.previousElementSibling;
+                    logoUrlInput.value = currentImg ? currentImg.getAttribute('src') : DEFAULT_LOGO;
+                    logoApplyAllInput.checked = true;
+                    logoModal.classList.remove('hidden');
+                    logoModal.classList.add('flex');
+                });
+            });
+
+            function closeLogoModal() {
+                logoModal.classList.add('hidden');
+                logoModal.classList.remove('flex');
+                pendingLogo = null;
+            }
+
+            document.getElementById('close-logo-modal').addEventListener('click', closeLogoModal);
+            document.getElementById('cancel-logo-modal').addEventListener('click', closeLogoModal);
+
+            logoFileInput.addEventListener('change', (e) => {
+                const file = e.target.files[0];
+                if (!file) return;
+                const reader = new FileReader();
+                reader.onload = (ev) => { pendingLogo = ev.target.result; };
+                reader.readAsDataURL(file);
+            });
+
+            logoForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                if (!requireAuth()) return;
+                const value = pendingLogo || logoUrlInput.value.trim() || DEFAULT_LOGO;
+                const logos = getLogos();
+                if (logoApplyAllInput.checked) {
+                    logos.all = value;
+                    logos.nav = value;
+                    logos.hero = value;
+                    logos.footer = value;
+                } else {
+                    logos[activeLogoSlot] = value;
+                }
+                saveLogos(logos);
+                applyLogos();
+                closeLogoModal();
+            });
+
+            document.getElementById('reset-logo').addEventListener('click', () => {
+                if (!requireAuth()) return;
+                localStorage.removeItem(LOGOS_KEY);
+                applyLogos();
+                closeLogoModal();
+            });
+
+            // Modal Añadir / Editar Inmueble
+            function openModal(prop = null) {
+                pendingImage = null;
+                document.getElementById('prop-file').value = '';
+                if (prop) {
+                    modalHeading.textContent = 'Editar Producto / Inmueble';
+                    document.getElementById('prop-id').value = prop.id;
+                    document.getElementById('prop-category').value = prop.category;
+                    document.getElementById('prop-title').value = prop.title;
+                    document.getElementById('prop-price').value = prop.price;
+                    document.getElementById('prop-location').value = prop.location;
+                    document.getElementById('prop-details').value = prop.details;
+                    document.getElementById('prop-image-url').value = prop.image;
+                } else {
+                    modalHeading.textContent = 'Añadir Nuevo Producto';
+                    form.reset();
+                    document.getElementById('prop-id').value = '';
+                }
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+
+            function closeModal() {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                pendingImage = null;
+            }
+
+            addPropBtn.addEventListener('click', () => {
+                if (!requireAuth()) return;
+                openModal(null);
+            });
+
+            document.getElementById('close-modal').addEventListener('click', closeModal);
+            document.getElementById('cancel-modal').addEventListener('click', closeModal);
+
+            document.getElementById('prop-file').addEventListener('change', (e) => {
+                const file = e.target.files[0];
+                if (!file) return;
+                const reader = new FileReader();
+                reader.onload = (ev) => { pendingImage = ev.target.result; };
+                reader.readAsDataURL(file);
+            });
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                if (!requireAuth()) return;
+
+                const list = getProperties();
+                const id = document.getElementById('prop-id').value || 'p_' + Date.now();
+                const newItem = {
+                    id,
+                    category: document.getElementById('prop-category').value,
+                    title: document.getElementById('prop-title').value.trim(),
+                    price: document.getElementById('prop-price').value.trim(),
+                    location: document.getElementById('prop-location').value.trim(),
+                    details: document.getElementById('prop-details').value.trim(),
+                    image: pendingImage || document.getElementById('prop-image-url').value.trim() || DEFAULT_LOGO
+                };
+
+                const idx = list.findIndex(item => item.id === id);
+                if (idx >= 0) {
+                    list[idx] = newItem;
+                } else {
+                    list.unshift(newItem);
+                }
+
+                saveProperties(list);
+                renderProperties();
+                closeModal();
+            });
+
+            window.terraEditProp = function (id) {
+                if (!requireAuth()) return;
+                const prop = getProperties().find(p => p.id === id);
+                if (prop) openModal(prop);
+            };
+
+            window.terraDeleteProp = function (id) {
+                if (!requireAuth()) return;
+                if (!confirm('¿Seguro que deseas eliminar este inmueble?')) return;
+                const list = getProperties().filter(p => p.id !== id);
+                saveProperties(list);
+                renderProperties();
+            };
+
+            loadTexts();
+            applyLogos();
+            renderProperties();
+        })();
+    </script>
+
 </body>
 </html>
